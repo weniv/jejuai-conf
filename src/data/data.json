@@ -88,6 +88,7 @@
       { "name": "K-하이테크 플랫폼 사업단", "src": "/images/partners/k-hightech.svg", "width": 177, "height": 32, "scale": 0.8 },
       { "name": "제주창조경제혁신센터", "src": "/images/partners/ccei.svg", "width": 194, "height": 40 },
       { "name": "제주산학융합원", "src": "/images/partners/jeju-iuc.svg", "width": 172, "height": 44 },
+      { "name": "카카오", "src": "/images/partners/kakao.svg", "width": 600, "height": 183, "scale": 0.7 },
       { "name": "위니브", "src": "/images/partners/weniv.svg", "width": 145, "height": 40 }
     ]
   },
